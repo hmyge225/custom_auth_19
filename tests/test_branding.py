@@ -104,6 +104,6 @@ class TestAuthBranding(TransactionCase):
         self.assertIn('/web/login?', self.other.custom_auth_login_url)
 
     def test_authentication_styles_compile_with_odoo_sass(self):
-        stylesheet = file_path('custom_auth/static/src/scss/auth.scss')
+        stylesheet = file_path('custom_auth_19/static/src/scss/auth.scss')
         css = sass.compile(filename=stylesheet, output_style='compressed')
-        self.assertIn('body.o_custom_auth .ca-shell', css)
+        self.assertIn('body.o_custom_auth_19 .ca-shell', css)

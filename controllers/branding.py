@@ -10,7 +10,7 @@ from ..models.res_company import RASTER_TYPES
 
 
 class CustomAuthBranding(http.Controller):
-    @http.route('/custom_auth/image/<string:kind>', type='http', auth='public',
+    @http.route('/custom_auth_19/image/<string:kind>', type='http', auth='public',
                 methods=['GET'], readonly=True, sitemap=False)
     def image(self, kind, **kwargs):
         """Expose only the two public branding images of the resolved company."""

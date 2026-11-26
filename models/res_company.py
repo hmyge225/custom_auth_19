@@ -192,7 +192,7 @@ class ResCompany(models.Model):
             'secondary': secondary,
             'secondary_ink': contrast_color(secondary),
             'link_color': link_color(primary),
-            'logo_url': '/custom_auth/image/logo?' + query,
-            'background_url': ('/custom_auth/image/background?' + query) if company.custom_auth_background
-                              else '/custom_auth/static/src/img/login_background.webp',
+            'logo_url': '/custom_auth_19/image/logo?' + query,
+            'background_url': ('/custom_auth_19/image/background?' + query) if company.custom_auth_background
+                              else '/custom_auth_19/static/src/img/login_background.webp',
         }

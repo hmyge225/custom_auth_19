@@ -6,7 +6,7 @@
     'category': 'Tools',
     'author': 'WACC SARL',
     'license': 'LGPL-3',
-    'icon': '/custom_auth/static/description/icon.png',
+    'icon': '/custom_auth_19/static/description/icon.png',
     'depends': ['web', 'base_setup', 'auth_signup', 'auth_totp'],
     'data': [
         'security/ir.model.access.csv',
@@ -15,7 +15,7 @@
     ],
     'assets': {
         'web.assets_frontend': [
-            'custom_auth/static/src/scss/auth.scss',
+            'custom_auth_19/static/src/scss/auth.scss',
         ],
     },
     'installable': True,

@@ -77,7 +77,7 @@ native `ir.module.module.button_immediate_uninstall()`.
 
 Contrôles après désinstallation :
 
-- `custom_auth` à l'état `uninstalled` et vues héritées retirées.
+- `custom_auth_19` à l'état `uninstalled` et vues héritées retirées.
 - Nombre de sociétés et nombre d'utilisateurs identiques avant et après.
 - Module natif `auth_totp` toujours installé.
 - `/web/login`, `/web/signup` et `/web/reset_password` répondent en HTTP 200, avec

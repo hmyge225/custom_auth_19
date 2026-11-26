@@ -15,12 +15,12 @@ le contenu peut défiler naturellement : aucun champ ni bouton n'est masqué.
 
 ## Installation
 
-Copier le dossier `custom_auth` dans un répertoire de l'`addons_path`. Dans ce
+Copier le dossier `custom_auth_19` dans un répertoire de l'`addons_path`. Dans ce
 template, le montage `./addons:/mnt/extra-addons` est déjà configuré.
 
 ```bash
 # Remplacer NOM_BASE par la base cible. Ces commandes ne créent aucun utilisateur.
-docker compose exec -T web odoo -d NOM_BASE -i custom_auth --stop-after-init --no-http --dev=none
+docker compose exec -T web odoo -d NOM_BASE -i custom_auth_19 --stop-after-init --no-http --dev=none
 docker compose restart web
 ```
 
@@ -127,7 +127,7 @@ société principale. Le module ne réécrit pas les e-mails natifs ni leurs jet
   d'accès, fournisseurs OAuth déjà installés, 2FA et redirections restent natifs.
 - Le `sudo()` du rendu est limité à la lecture des paramètres publics de branding.
   Il n'est jamais appliqué à l'authentification ou aux droits de l'utilisateur.
-- Tous les styles sont sous `body.o_custom_auth`. Aucun style n'est appliqué au
+- Tous les styles sont sous `body.o_custom_auth_19`. Aucun style n'est appliqué au
   back-office, au gestionnaire de bases ou aux pages dont le branding est désactivé.
 - Pas de police, image distante ou bibliothèque JavaScript externe. Les champs,
   labels natifs, parcours clavier et indicateurs de focus sont conservés ; la
@@ -142,15 +142,15 @@ Exécuter les tests sur une **base jetable dédiée**, pas sur la base métier :
 
 ```bash
 docker compose exec -T web odoo \
-  -d custom_auth_validation -i custom_auth \
-  --without-demo=True --test-enable --test-tags /custom_auth \
+  -d custom_auth_validation -i custom_auth_19 \
+  --without-demo=True --test-enable --test-tags /custom_auth_19 \
   --stop-after-init --dev=none --http-port=8079 --gevent-port=8089 \
   --max-cron-threads=0 --logfile=/tmp/custom-auth-validation.log
 
 docker compose exec -T web tail -n 60 /tmp/custom-auth-validation.log
 ```
 
-Pour rejouer après une modification, remplacer `-i custom_auth` par `-u custom_auth`.
+Pour rejouer après une modification, remplacer `-i custom_auth_19` par `-u custom_auth_19`.
 Les tests couvrent la configuration par société, les droits, les domaines, les
 entrées invalides, les contrastes, les formulaires natifs, le refus CSRF, l'échec et
 le succès de connexion, la validation d'inscription, le parcours de réinitialisation,
@@ -166,17 +166,17 @@ d'accès et d'OAuth dépend des modules et fournisseurs configurés dans l'insta
 ## Mise à jour et maintenance
 
 ```bash
-docker compose exec -T web odoo -d NOM_BASE -u custom_auth --stop-after-init --no-http --dev=none
+docker compose exec -T web odoo -d NOM_BASE -u custom_auth_19 --stop-after-init --no-http --dev=none
 docker compose restart web
 ```
 
-Conserver le nom technique `custom_auth` lors des déploiements. Sauvegarder la base
+Conserver le nom technique `custom_auth_19` lors des déploiements. Sauvegarder la base
 avant les mises à jour ; les images personnalisées sont stockées dans les champs
 de la société, et non sur un service externe. Aucun secret ni nom de client n'est
 présent dans les sources. Le visuel livré et son origine sont documentés dans
 [ASSETS.md](ASSETS.md).
 
-Pour GitHub, versionner tout le dossier `addons/custom_auth`, y compris les vues,
+Pour GitHub, versionner tout le dossier `addons/custom_auth_19`, y compris les vues,
 SCSS, traductions, tests et le WebP. Ne pas versionner les `__pycache__`, bases,
 exports de données, sauvegardes ni fichiers locaux de secrets.
 
@@ -190,11 +190,11 @@ Pour supprimer le module, utiliser **Applications → Custom Auth → Désinstal
 Odoo supprime les vues héritées, le modèle de domaines, les champs et les données
 appartenant au module ; les comptes, mots de passe, sociétés et formulaires natifs
 restent gérés par leurs modules d'origine. Recharger la page après désinstallation.
-Le SCSS ne peut plus s'appliquer puisque la classe `o_custom_auth` n'est plus rendue.
+Le SCSS ne peut plus s'appliquer puisque la classe `o_custom_auth_19` n'est plus rendue.
 
 La vérification de désinstallation doit être réalisée sur la base de validation :
 contrôler ensuite que `/web/login`, `/web/signup` et `/web/reset_password` répondent
-avec leur structure native, et que `custom_auth` est à l'état `uninstalled`.
+avec leur structure native, et que `custom_auth_19` est à l'état `uninstalled`.
 Le compte rendu de la validation du module est fourni dans [VALIDATION.md](VALIDATION.md).
 
 ## Licence

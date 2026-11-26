@@ -54,7 +54,7 @@ class TestCustomAuthPages(HttpCase):
 
     def test_native_login_form_and_extensions_are_preserved(self):
         document = self._document(debug='1')
-        self.assertTrue(document.xpath('//body[contains(@class, "o_custom_auth")]'))
+        self.assertTrue(document.xpath('//body[contains(@class, "o_custom_auth_19")]'))
         self.assertEqual(document.xpath('string(//h1[@id="ca-title"])'), 'A distinct welcome')
         self.assertTrue(document.xpath('//form[@action="/web/login"]//input[@name="csrf_token"]'))
         self.assertTrue(document.xpath('//input[@name="password" and @type="password"]'))
@@ -168,12 +168,12 @@ class TestCustomAuthPages(HttpCase):
         self.assertIn('o_web_client', response.text)
 
     def test_public_images_are_narrowly_scoped(self):
-        response = self.url_open(self._path('/custom_auth/image/logo'))
+        response = self.url_open(self._path('/custom_auth_19/image/logo'))
         self.assertEqual(response.status_code, 200)
         self.assertTrue(response.headers['Content-Type'].startswith('image/'))
         self.assertEqual(response.headers['X-Content-Type-Options'], 'nosniff')
-        self.assertEqual(self.url_open(self._path('/custom_auth/image/api_key')).status_code, 404)
-        self.assertEqual(self.url_open(self._path('/custom_auth/image/background')).status_code, 404)
+        self.assertEqual(self.url_open(self._path('/custom_auth_19/image/api_key')).status_code, 404)
+        self.assertEqual(self.url_open(self._path('/custom_auth_19/image/background')).status_code, 404)
 
     def test_custom_text_is_escaped_and_disabled_branding_is_native(self):
         self.other.custom_auth_title = '<script>alert("test")</script>'
@@ -183,7 +183,7 @@ class TestCustomAuthPages(HttpCase):
         self.other.custom_auth_enabled = False
         response = self.url_open(self._path())
         self.assertEqual(response.status_code, 200)
-        self.assertNotIn('o_custom_auth', html.fromstring(response.content).xpath('string(//body/@class)'))
+        self.assertNotIn('o_custom_auth_19', html.fromstring(response.content).xpath('string(//body/@class)'))
         self.assertNotIn('class="ca-stage"', response.text)
         self.assertIn('oe_login_form', response.text)
 

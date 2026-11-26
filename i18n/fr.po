@@ -1,6 +1,6 @@
 # Translation of Odoo Server.
 # This file contains the translation of the following modules:
-# 	* custom_auth
+# 	* custom_auth_19
 #
 msgid ""
 msgstr ""
@@ -16,8 +16,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.login_layout
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.login_layout
 msgid ""
 "<span class=\"ca-caption-icon\" aria-hidden=\"true\"><i class=\"fa fa-shield\"/></span>\n"
 "                            <span>Your everyday work, connected.</span>"
@@ -25,101 +25,101 @@ msgstr ""
 "<span class=\"ca-caption-icon\" aria-hidden=\"true\"><i class=\"fa fa-shield\"/></span>\n"
 "                            <span>Votre travail, simplement connecté.</span>"
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.login_layout
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.login_layout
 msgid "<span class=\"ca-eyebrow\">Your professional workspace</span>"
 msgstr "<span class=\"ca-eyebrow\">Votre espace professionnel</span>"
 
-#. module: custom_auth
-#: model:ir.model.constraint,message:custom_auth.constraint_custom_auth_domain_hostname_unique
+#. module: custom_auth_19
+#: model:ir.model.constraint,message:custom_auth_19.constraint_custom_auth_domain_hostname_unique
 msgid "An authentication domain can belong to only one company."
 msgstr "Un domaine de connexion ne peut appartenir qu'à une seule société."
 
-#. module: custom_auth
-#: model:ir.model,name:custom_auth.model_custom_auth_domain
+#. module: custom_auth_19
+#: model:ir.model,name:custom_auth_19.model_custom_auth_domain
 msgid "Authentication Branding Domain"
 msgstr "Domaine de personnalisation de la connexion"
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "Background image"
 msgstr "Image d'arrière-plan"
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "Brand colors"
 msgstr "Couleurs de l'entreprise"
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_res_company__custom_auth_login_url
-#: model:ir.model.fields,field_description:custom_auth.field_res_config_settings__custom_auth_login_url
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_company__custom_auth_login_url
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_config_settings__custom_auth_login_url
 msgid "Branded login URL"
 msgstr "Lien de connexion personnalisé"
 
-#. module: custom_auth
+#. module: custom_auth_19
 #. odoo-python
-#: code:addons/custom_auth/models/res_company.py:0
+#: code:addons/custom_auth_19/models/res_company.py:0
 msgid "Colors must use the format #RRGGBB."
 msgstr "Les couleurs doivent utiliser le format #RRGGBB."
 
-#. module: custom_auth
-#: model:ir.model,name:custom_auth.model_res_company
+#. module: custom_auth_19
+#: model:ir.model,name:custom_auth_19.model_res_company
 msgid "Companies"
 msgstr "Sociétés"
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_custom_auth_domain__company_id
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_custom_auth_domain__company_id
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "Company"
 msgstr "Société"
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "Company identification"
 msgstr "Identification de l'entreprise"
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_res_company__custom_auth_slogan
-#: model:ir.model.fields,field_description:custom_auth.field_res_config_settings__custom_auth_slogan
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_company__custom_auth_slogan
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_config_settings__custom_auth_slogan
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "Company slogan"
 msgstr "Slogan de l'entreprise"
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.login_layout
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.login_layout
 msgid "Company welcome"
 msgstr "Bienvenue dans votre entreprise"
 
-#. module: custom_auth
-#: model:ir.model,name:custom_auth.model_res_config_settings
+#. module: custom_auth_19
+#: model:ir.model,name:custom_auth_19.model_res_config_settings
 msgid "Config Settings"
 msgstr "Paramètres de configuration"
 
-#. module: custom_auth
+#. module: custom_auth_19
 #. odoo-python
-#: code:addons/custom_auth/models/res_company.py:0
+#: code:addons/custom_auth_19/models/res_company.py:0
 msgid "Create your account."
 msgstr "Créez votre compte."
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_custom_auth_domain__create_uid
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_custom_auth_domain__create_uid
 msgid "Created by"
 msgstr "Créé par"
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_custom_auth_domain__create_date
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_custom_auth_domain__create_date
 msgid "Created on"
 msgstr "Créé le"
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_res_company__custom_auth_enabled
-#: model:ir.model.fields,field_description:custom_auth.field_res_config_settings__custom_auth_enabled
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_company__custom_auth_enabled
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_config_settings__custom_auth_enabled
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "Customize authentication"
 msgstr "Personnaliser l'authentification"
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid ""
 "Disable to display the native Odoo login, signup and password reset pages "
 "for this company."
@@ -127,40 +127,40 @@ msgstr ""
 "Désactivez pour afficher les pages natives de connexion, d'inscription et de"
 " réinitialisation du mot de passe pour cette société."
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_custom_auth_domain__display_name
-#: model:ir.model.fields,field_description:custom_auth.field_res_company__display_name
-#: model:ir.model.fields,field_description:custom_auth.field_res_config_settings__display_name
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_custom_auth_domain__display_name
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_company__display_name
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_config_settings__display_name
 msgid "Display Name"
 msgstr "Nom affiché"
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "Displayed over the background image. Line breaks are supported."
 msgstr "Affiché sur l'image de fond. Les sauts de ligne sont acceptés."
 
-#. module: custom_auth
+#. module: custom_auth_19
 #. odoo-python
-#: code:addons/custom_auth/models/res_company.py:0
+#: code:addons/custom_auth_19/models/res_company.py:0
 msgid "Enter a valid support email address."
 msgstr "Saisissez une adresse e-mail valide pour le support."
 
-#. module: custom_auth
+#. module: custom_auth_19
 #. odoo-python
-#: code:addons/custom_auth/models/res_company.py:0
+#: code:addons/custom_auth_19/models/res_company.py:0
 msgid "Enter a valid support phone number."
 msgstr "Saisissez un numéro de téléphone valide pour le support."
 
-#. module: custom_auth
+#. module: custom_auth_19
 #. odoo-python
-#: code:addons/custom_auth/models/branding_domain.py:0
+#: code:addons/custom_auth_19/models/branding_domain.py:0
 msgid "Enter an exact hostname, without a scheme, path or wildcard."
 msgstr ""
 "Saisissez un nom de domaine exact, sans protocole, chemin ni caractère "
 "générique."
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid ""
 "Exact domains take priority over the public login identifier. This selects "
 "branding, never user permissions or a database."
@@ -168,43 +168,43 @@ msgstr ""
 "Les domaines exacts sont prioritaires sur l'identifiant public. Ce choix "
 "concerne l'apparence, jamais les droits utilisateur ni la base de données."
 
-#. module: custom_auth
+#. module: custom_auth_19
 #. odoo-python
-#: code:addons/custom_auth/models/res_company.py:0
+#: code:addons/custom_auth_19/models/res_company.py:0
 msgid "Follow the steps below to regain access to your account."
 msgstr "Suivez les étapes ci-dessous pour retrouver votre accès."
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_res_company__custom_auth_footer
-#: model:ir.model.fields,field_description:custom_auth.field_res_config_settings__custom_auth_footer
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_company__custom_auth_footer
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_config_settings__custom_auth_footer
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "Footer text"
 msgstr "Texte du pied de page"
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_custom_auth_domain__hostname
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_custom_auth_domain__hostname
 msgid "Hostname"
 msgstr "Nom de domaine"
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_custom_auth_domain__id
-#: model:ir.model.fields,field_description:custom_auth.field_res_company__id
-#: model:ir.model.fields,field_description:custom_auth.field_res_config_settings__id
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_custom_auth_domain__id
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_company__id
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_config_settings__id
 msgid "ID"
 msgstr "ID"
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_custom_auth_domain__write_uid
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_custom_auth_domain__write_uid
 msgid "Last Updated by"
 msgstr "Dernière modification par"
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_custom_auth_domain__write_date
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_custom_auth_domain__write_date
 msgid "Last Updated on"
 msgstr "Dernière modification le"
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid ""
 "Leave empty to use the translated defaults. Signup, reset and verification "
 "pages keep context-specific headings."
@@ -213,60 +213,60 @@ msgstr ""
 "d'inscription, de réinitialisation et de vérification conservent leurs "
 "titres spécifiques."
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_res_company__custom_auth_background
-#: model:ir.model.fields,field_description:custom_auth.field_res_config_settings__custom_auth_background
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_company__custom_auth_background
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_config_settings__custom_auth_background
 msgid "Login background"
 msgstr "Image de fond de la connexion"
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "Login customization"
 msgstr "Personnalisation de la connexion"
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_res_company__custom_auth_domain_ids
-#: model:ir.model.fields,field_description:custom_auth.field_res_config_settings__custom_auth_domain_ids
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_company__custom_auth_domain_ids
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_config_settings__custom_auth_domain_ids
 msgid "Login domains"
 msgstr "Domaines de connexion"
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_res_company__custom_auth_slug
-#: model:ir.model.fields,field_description:custom_auth.field_res_config_settings__custom_auth_slug
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_company__custom_auth_slug
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_config_settings__custom_auth_slug
 msgid "Login identifier"
 msgstr "Identifiant de connexion"
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_res_company__custom_auth_logo
-#: model:ir.model.fields,field_description:custom_auth.field_res_config_settings__custom_auth_logo
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_company__custom_auth_logo
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_config_settings__custom_auth_logo
 msgid "Login logo"
 msgstr "Logo de connexion"
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "Logo"
 msgstr "Logo"
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.login_layout
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.login_layout
 msgid "Manage Databases"
 msgstr "Gestion des bases de données"
 
-#. module: custom_auth
+#. module: custom_auth_19
 #. odoo-python
-#: code:addons/custom_auth/models/res_company.py:0
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#: code:addons/custom_auth_19/models/res_company.py:0
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "Need help?"
 msgstr "Besoin d'aide ?"
 
-#. module: custom_auth
+#. module: custom_auth_19
 #. odoo-python
-#: code:addons/custom_auth/models/res_company.py:0
+#: code:addons/custom_auth_19/models/res_company.py:0
 msgid "One more step to securely access your workspace."
 msgstr "Une dernière étape pour accéder à votre espace en toute sécurité."
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid ""
 "Only these explicitly configured contact details are published on the login "
 "page."
@@ -274,97 +274,97 @@ msgstr ""
 "Seules ces coordonnées explicitement renseignées sont publiées sur la page "
 "de connexion."
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "Optional login-specific logo. The company logo is used when empty."
 msgstr ""
 "Logo facultatif propre à la connexion. Le logo de la société est utilisé si "
 "ce champ est vide."
 
-#. module: custom_auth
-#: model:ir.model.fields,help:custom_auth.field_res_company__custom_auth_slug
-#: model:ir.model.fields,help:custom_auth.field_res_config_settings__custom_auth_slug
+#. module: custom_auth_19
+#: model:ir.model.fields,help:custom_auth_19.field_res_company__custom_auth_slug
+#: model:ir.model.fields,help:custom_auth_19.field_res_config_settings__custom_auth_slug
 msgid ""
 "Optional public identifier, for example acme. It selects appearance only."
 msgstr ""
 "Identifiant public facultatif, par exemple mon-entreprise. Il sélectionne "
 "uniquement l'apparence."
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid ""
 "PNG, JPEG, WebP or GIF. A bundled security photograph is used when empty."
 msgstr ""
 "PNG, JPEG, WebP ou GIF. Une photographie de gardiennage est fournie par "
 "défaut."
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "Plain text only. The default is the current year and the company name."
 msgstr ""
 "Texte simple uniquement. Par défaut : année courante et nom de la société."
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.login_layout
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.login_layout
 msgid "Powered by <span>Odoo</span>"
 msgstr "Généré par <span>Odoo</span>"
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_res_company__custom_auth_primary_color
-#: model:ir.model.fields,field_description:custom_auth.field_res_config_settings__custom_auth_primary_color
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_company__custom_auth_primary_color
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_config_settings__custom_auth_primary_color
 msgid "Primary color"
 msgstr "Couleur principale"
 
-#. module: custom_auth
+#. module: custom_auth_19
 #. odoo-python
-#: code:addons/custom_auth/models/res_company.py:0
+#: code:addons/custom_auth_19/models/res_company.py:0
 msgid "Reset your password."
 msgstr "Réinitialisez votre mot de passe."
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_res_company__custom_auth_secondary_color
-#: model:ir.model.fields,field_description:custom_auth.field_res_config_settings__custom_auth_secondary_color
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_company__custom_auth_secondary_color
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_config_settings__custom_auth_secondary_color
 msgid "Secondary color"
 msgstr "Couleur secondaire"
 
-#. module: custom_auth
+#. module: custom_auth_19
 #. odoo-python
-#: code:addons/custom_auth/models/res_company.py:0
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#: code:addons/custom_auth_19/models/res_company.py:0
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "Sign in to access your workspace."
 msgstr "Connectez-vous pour accéder à votre espace de travail."
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_res_company__custom_auth_support_email
-#: model:ir.model.fields,field_description:custom_auth.field_res_config_settings__custom_auth_support_email
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_company__custom_auth_support_email
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_config_settings__custom_auth_support_email
 msgid "Support email"
 msgstr "E-mail du support"
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_res_company__custom_auth_support_label
-#: model:ir.model.fields,field_description:custom_auth.field_res_config_settings__custom_auth_support_label
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_company__custom_auth_support_label
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_config_settings__custom_auth_support_label
 msgid "Support label"
 msgstr "Libellé du support"
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_res_company__custom_auth_support_phone
-#: model:ir.model.fields,field_description:custom_auth.field_res_config_settings__custom_auth_support_phone
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_company__custom_auth_support_phone
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_config_settings__custom_auth_support_phone
 msgid "Support phone"
 msgstr "Téléphone du support"
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "Technical support"
 msgstr "Support technique"
 
-#. module: custom_auth
-#: model:ir.model.constraint,message:custom_auth.constraint_res_company_custom_auth_slug_unique
+#. module: custom_auth_19
+#: model:ir.model.constraint,message:custom_auth_19.constraint_res_company_custom_auth_slug_unique
 msgid "The login identifier must be unique across companies."
 msgstr "L'identifiant de connexion doit être unique entre les sociétés."
 
-#. module: custom_auth
+#. module: custom_auth_19
 #. odoo-python
-#: code:addons/custom_auth/models/res_company.py:0
+#: code:addons/custom_auth_19/models/res_company.py:0
 msgid ""
 "The login identifier must start with a lowercase letter and contain only "
 "lowercase letters, digits and hyphens (63 characters maximum)."
@@ -372,8 +372,8 @@ msgstr ""
 "L'identifiant doit commencer par une lettre minuscule et contenir uniquement"
 " des lettres minuscules, des chiffres et des tirets (63 caractères maximum)."
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid ""
 "These settings apply only to the current company. Switch company to "
 "configure another brand."
@@ -381,51 +381,51 @@ msgstr ""
 "Ces réglages concernent uniquement la société actuelle. Changez de société "
 "pour configurer une autre identité."
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "Use #RRGGBB. Text contrast is calculated automatically."
 msgstr "Utilisez #RRGGBB. Le contraste du texte est calculé automatiquement."
 
-#. module: custom_auth
+#. module: custom_auth_19
 #. odoo-python
-#: code:addons/custom_auth/models/res_company.py:0
+#: code:addons/custom_auth_19/models/res_company.py:0
 msgid "Use a PNG, JPEG, WebP or GIF image."
 msgstr "Utilisez une image PNG, JPEG, WebP ou GIF."
 
-#. module: custom_auth
+#. module: custom_auth_19
 #. odoo-python
-#: code:addons/custom_auth/models/res_company.py:0
+#: code:addons/custom_auth_19/models/res_company.py:0
 msgid "Verify your identity."
 msgstr "Vérifiez votre identité."
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "Welcome"
 msgstr "Bienvenue"
 
-#. module: custom_auth
+#. module: custom_auth_19
 #. odoo-python
-#: code:addons/custom_auth/models/res_company.py:0
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#: code:addons/custom_auth_19/models/res_company.py:0
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "Welcome back."
 msgstr "Heureux de vous retrouver."
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_res_company__custom_auth_welcome_message
-#: model:ir.model.fields,field_description:custom_auth.field_res_config_settings__custom_auth_welcome_message
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_company__custom_auth_welcome_message
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_config_settings__custom_auth_welcome_message
 msgid "Welcome message"
 msgstr "Message de bienvenue"
 
-#. module: custom_auth
-#: model:ir.model.fields,field_description:custom_auth.field_res_company__custom_auth_title
-#: model:ir.model.fields,field_description:custom_auth.field_res_config_settings__custom_auth_title
+#. module: custom_auth_19
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_company__custom_auth_title
+#: model:ir.model.fields,field_description:custom_auth_19.field_res_config_settings__custom_auth_title
 msgid "Welcome title"
 msgstr "Titre de bienvenue"
 
-#. module: custom_auth
+#. module: custom_auth_19
 #. odoo-python
-#: code:addons/custom_auth/models/res_company.py:0
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#: code:addons/custom_auth_19/models/res_company.py:0
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid ""
 "Your business.\n"
 "In good hands."
@@ -433,29 +433,29 @@ msgstr ""
 "Votre activité.\n"
 "En toute sérénité."
 
-#. module: custom_auth
+#. module: custom_auth_19
 #. odoo-python
-#: code:addons/custom_auth/models/res_company.py:0
+#: code:addons/custom_auth_19/models/res_company.py:0
 msgid "Your workspace is just a few details away."
 msgstr "Quelques informations suffisent pour rejoindre votre espace."
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "login.example.com"
 msgstr "connexion.exemple.com"
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.res_config_settings_view_form
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.res_config_settings_view_form
 msgid "my-company"
 msgstr "mon-entreprise"
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.login_company_hint
-#: model_terms:ir.ui.view,arch_db:custom_auth.signup_password_labels
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.login_company_hint
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.signup_password_labels
 msgid "Show or hide password"
 msgstr "Afficher ou masquer le mot de passe"
 
-#. module: custom_auth
-#: model_terms:ir.ui.view,arch_db:custom_auth.signup_password_labels
+#. module: custom_auth_19
+#: model_terms:ir.ui.view,arch_db:custom_auth_19.signup_password_labels
 msgid "Show or hide password confirmation"
 msgstr "Afficher ou masquer la confirmation du mot de passe"
