@@ -1,0 +1,252 @@
+// All rules are scoped to the customized authentication body. Native pages
+// and the backend never receive this class, including when branding is off.
+body.o_custom_auth {
+    --ca-text: #202c29;
+    --ca-muted: #65736e;
+    --ca-border: #dce3df;
+    background: #eef1ed !important;
+    color: var(--ca-text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+
+    #wrapwrap { background: transparent; }
+    #wrapwrap > main { min-height: 100svh; }
+
+    .ca-stage {
+        min-height: 100svh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px 40px;
+    }
+
+    .ca-shell {
+        display: grid;
+        grid-template-columns: minmax(380px, 0.92fr) minmax(0, 1.48fr);
+        width: 100%;
+        max-width: 1220px;
+        min-height: unquote("min(820px, calc(100svh - 48px))");
+        border: 1px solid rgba(24, 47, 38, 0.06);
+        border-radius: 20px;
+        background: #fff;
+        box-shadow: 0 22px 80px rgba(30, 54, 43, 0.09);
+        overflow: hidden;
+    }
+
+    .ca-panel {
+        min-width: 0;
+        padding: 38px 44px 26px;
+        display: flex;
+        flex-direction: column;
+        background: #fff;
+    }
+
+    .ca-brand { min-height: 66px; display: flex; align-items: center; margin-bottom: 34px; }
+    .ca-logo { display: block; max-width: 205px; max-height: 68px; width: auto; height: auto; object-fit: contain; object-position: left center; }
+    .ca-heading { margin-bottom: 28px; }
+    .ca-eyebrow { display: block; margin-bottom: 12px; color: var(--ca-link); font-size: 10px; font-weight: 650; letter-spacing: 1.7px; text-transform: uppercase; }
+    .ca-heading h1 { margin: 0 0 10px; color: var(--ca-text); font-size: clamp(25px, 2.2vw, 32px); line-height: 1.17; font-weight: 650; letter-spacing: -1.1px; }
+    .ca-heading p { margin: 0; font-size: 13px; line-height: 1.65; color: var(--ca-muted); white-space: pre-line; overflow-wrap: anywhere; }
+    .ca-form-area { margin-bottom: 28px; }
+
+    .ca-panel {
+        .oe_login_form, .oe_signup_form, .oe_reset_password_form {
+            max-width: none !important;
+            width: 100%;
+            margin: 0 !important;
+        }
+        .oe_structure:empty { display: none; }
+        .form-label, .col-form-label {
+            color: #2d3a34;
+            font-size: 12px;
+            font-weight: 600;
+            line-height: 1.5;
+            margin-bottom: 9px;
+            padding-top: 0;
+        }
+        .field-login, .field-name, .field-password, .field-confirm_password { margin-bottom: 20px !important; }
+        .field-password { padding-top: 0 !important; }
+        .form-control {
+            min-height: 46px;
+            padding: 12px 14px;
+            border: 1px solid var(--ca-border);
+            border-radius: 8px;
+            background: #fafbf9;
+            color: var(--ca-text);
+            font-size: 13px;
+            line-height: 1.5;
+            box-shadow: none;
+            transition: border-color 150ms ease, background-color 150ms ease;
+            &::placeholder { color: #78847e; opacity: 1; }
+            &:focus { background: #fff; border-color: var(--ca-link); outline: 2px solid var(--ca-link); outline-offset: 2px; box-shadow: none; }
+        }
+        .input-group {
+            margin-bottom: 0 !important;
+            .form-control { border-right: 0; }
+            .btn { border-color: var(--ca-border) !important; background: #fafbf9; color: #52625a; min-width: 43px; border-radius: 0 8px 8px 0; }
+            &:focus-within { border-radius: 8px; outline: 2px solid var(--ca-link); outline-offset: 2px; }
+            .form-control:focus { outline: none; border-color: var(--ca-border); }
+        }
+        .o_caps_lock_warning > .d-flex { gap: 8px; align-items: baseline !important; }
+        .o_caps_lock_warning > .d-flex > a { margin: 0; padding: 0 0 9px; font-size: 11px; text-align: right; }
+        a, .btn-link { color: var(--ca-link); text-decoration: none; }
+        a:hover, .btn-link:hover { color: var(--ca-link); text-decoration: underline; }
+        a:focus-visible, button:focus-visible { outline: 2px solid var(--ca-link); outline-offset: 3px; box-shadow: none; }
+        .btn { font-size: 12px; }
+        .oe_login_buttons { padding-top: 22px !important; gap: 0; }
+        .btn-primary {
+            min-height: 46px;
+            border: 1px solid var(--ca-primary);
+            border-radius: 8px;
+            background: var(--ca-primary);
+            color: var(--ca-primary-ink);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.1px;
+            &:hover, &:focus, &:active { background: var(--ca-primary) !important; border-color: var(--ca-primary) !important; color: var(--ca-primary-ink) !important; filter: brightness(0.94); }
+        }
+        .oe_login_buttons > .btn-link { margin-top: 14px !important; padding: 3px 0; font-size: 12px; line-height: 1.6; }
+        .o_user_switch_btn { font-size: 11px; font-weight: 400; }
+        .o_user_switch {
+            > p { color: var(--ca-muted); font-size: 13px; }
+            .list-group-item { padding: 12px; border-color: var(--ca-border); background: #fafbf9; font-size: 13px; }
+        }
+        .o_login_auth {
+            > em { display: flex !important; align-items: center; gap: 12px; margin: 22px 0 17px !important; color: var(--ca-muted) !important; font-size: 11px; font-style: normal;
+                &::before, &::after { content: ""; flex: 1; height: 1px; background: #e7ece8; }
+            }
+            .list-group { gap: 10px; }
+            .list-group-item { min-height: 45px; padding: 11px 15px !important; border: 1px solid var(--ca-border); border-radius: 8px !important; color: #34473d; background: #fff; font-size: 12px;
+                &:hover { background: #f4f7f2; text-decoration: none; }
+                i { width: 20px; font-size: 17px; }
+            }
+        }
+        .alert { margin-top: 16px; padding: 12px 14px; border-radius: 8px; font-size: 12px; line-height: 1.6; overflow-wrap: anywhere; }
+        .oe_login_form > .card-title { display: none; }
+        input[type="checkbox"] { accent-color: var(--ca-primary); width: 16px; height: 16px; vertical-align: middle; margin-right: 5px; }
+        label[for="switch-remember"], form > .text-muted { font-size: 12px; line-height: 1.65; }
+    }
+
+    .ca-footer { margin-top: auto; font-size: 10px; color: var(--ca-muted); }
+    .ca-support { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; border-top: 1px solid #edf0ec; padding-top: 16px; margin-bottom: 14px; line-height: 1.7;
+        > span { width: 100%; font-weight: 600; color: #405249; }
+        a { display: inline-flex; align-items: center; gap: 6px; overflow-wrap: anywhere; max-width: 100%; }
+    }
+    .ca-copyright { margin: 0 0 9px; white-space: pre-line; overflow-wrap: anywhere; line-height: 1.6; }
+    .ca-native-footer { display: flex; flex-wrap: wrap; gap: 5px 12px; line-height: 1.6;
+        a { color: #65736e; }
+        a + a { border-left: 1px solid #dce3df; padding-left: 12px; }
+    }
+
+    .ca-visual { position: relative; min-width: 0; isolation: isolate; overflow: hidden; background: #183d33; color: #fff; }
+    .ca-visual-image, .ca-visual-shade { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .ca-visual-image { object-fit: cover; object-position: 72% center; z-index: -3; }
+    .ca-visual-shade { background: linear-gradient(180deg, rgba(3, 24, 19, 0.78), rgba(3, 24, 19, 0.64) 32%, rgba(3, 27, 21, 0.08) 60%, rgba(3, 27, 21, 0.72)); z-index: -2; }
+    .ca-visual-content { position: relative; padding: 48px 46px; }
+    .ca-visual-label { display: inline-flex; align-items: center; gap: 9px; padding: 7px 12px; border: 1px solid rgba(255, 255, 255, 0.32); border-radius: 50px; color: #fff; font-size: 10px; letter-spacing: 1.1px; font-weight: 500; text-transform: uppercase; overflow-wrap: anywhere; max-width: 100%; }
+    .ca-status-dot { flex: 0 0 auto; width: 5px; height: 5px; border-radius: 50%; background: var(--ca-secondary); }
+    .ca-slogan { max-width: 530px; margin: 27px 0 24px; font-size: clamp(32px, 3.3vw, 48px); font-weight: 500; line-height: 1.12; letter-spacing: -1.8px; white-space: pre-line; overflow-wrap: anywhere; text-wrap: balance; text-shadow: 0 2px 20px rgba(0, 0, 0, 0.22); }
+    .ca-visual-rule { width: 48px; height: 3px; border-radius: 2px; background: var(--ca-secondary); }
+    .ca-visual-caption { position: absolute; left: 46px; right: 36px; bottom: 34px; display: flex; align-items: center; gap: 11px; color: #fff; font-size: 11px; letter-spacing: 0.2px; }
+    .ca-caption-icon { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--ca-secondary); color: var(--ca-secondary-ink); font-size: 16px; }
+
+    // The longer signup form uses the same components with tighter spacing.
+    .ca-mode-signup {
+        .ca-panel { padding-top: 24px; padding-bottom: 22px; }
+        .ca-brand { min-height: 48px; margin-bottom: 20px; }
+        .ca-logo { max-height: 48px; }
+        .ca-heading { margin-bottom: 20px; }
+        .ca-heading h1 { font-size: 28px; }
+        .ca-eyebrow { margin-bottom: 8px; }
+        .ca-form-area { margin-bottom: 18px; }
+        .ca-panel {
+            .field-name, .field-login, .field-password, .field-confirm_password { margin-bottom: 14px !important; }
+            .form-label, .col-form-label { margin-bottom: 6px; }
+            .form-control { min-height: 42px; padding: 8px 12px; }
+            .oe_login_buttons { padding-top: 14px !important; }
+            .btn-primary { min-height: 42px; }
+            .o_login_auth > em { margin: 16px 0 12px !important; }
+            .o_login_auth .list-group-item { min-height: 42px; padding: 9px 14px !important; }
+        }
+    }
+
+    @media (max-width: 1100px) {
+        .ca-stage { padding: 24px; }
+        .ca-shell { grid-template-columns: minmax(350px, 1fr) minmax(0, 1.1fr); }
+        .ca-panel { padding: 32px; }
+        .ca-visual-content { padding: 40px 30px; }
+        .ca-visual-caption { left: 30px; }
+    }
+    @media (max-width: 767.98px) {
+        .ca-stage { padding: 24px 16px; align-items: flex-start; }
+        .ca-shell { display: flex; flex-direction: column; max-width: 480px; min-height: 0; border-radius: 16px; }
+        .ca-shell { min-height: calc(100svh - 48px); }
+        .ca-panel { flex: 1; padding: 30px 28px 24px; }
+        .ca-brand { margin-bottom: 30px; }
+        .ca-logo { max-height: 62px; max-width: 190px; }
+        .ca-heading h1 { font-size: 29px; }
+        .ca-panel .form-control { font-size: 16px; }
+        .ca-panel .form-label, .ca-panel .col-form-label { font-size: 13px; }
+        .ca-panel .btn-primary { font-size: 14px; }
+        .ca-heading { margin-bottom: 28px; }
+        .ca-visual { display: none; }
+        .ca-footer { padding-top: 12px; }
+    }
+    @media (max-width: 359px) {
+        .ca-stage { padding: 12px 8px; }
+        .ca-panel { padding: 25px 20px; }
+        .ca-heading h1 { font-size: 26px; }
+        .o_caps_lock_warning > .d-flex { flex-wrap: wrap; }
+    }
+    // Adapt to viewport height as well as width. Never clamp or hide a form:
+    // the card can still grow when custom text, zoom or validation needs space.
+    @media (max-height: 850px) {
+        .ca-stage { padding: 16px 24px; }
+        .ca-shell { min-height: calc(100svh - 32px); }
+        .ca-panel { padding: 24px 30px 20px; }
+        .ca-brand, .ca-mode-signup .ca-brand { min-height: 40px; margin-bottom: 12px; }
+        .ca-logo, .ca-mode-signup .ca-logo { max-height: 40px; }
+        .ca-eyebrow { display: none; }
+        .ca-heading, .ca-mode-signup .ca-heading { margin-bottom: 16px; }
+        .ca-heading h1, .ca-mode-signup .ca-heading h1 { font-size: 27px; }
+        .ca-heading p { font-size: 12px; line-height: 1.5; }
+        .ca-form-area, .ca-mode-signup .ca-form-area { margin-bottom: 14px; }
+        .ca-panel, .ca-mode-signup .ca-panel {
+            .field-name, .field-login, .field-password, .field-confirm_password { margin-bottom: 12px !important; }
+            .form-label, .col-form-label { margin-bottom: 6px; }
+            .form-control { min-height: 42px; padding: 8px 12px; }
+            .oe_login_buttons { padding-top: 14px !important; }
+            .oe_login_buttons > .btn-link { margin-top: 10px !important; }
+            .btn-primary { min-height: 42px; }
+            .o_login_auth > em { margin: 16px 0 12px !important; }
+            .o_login_auth .list-group-item { min-height: 42px; padding: 9px 14px !important; }
+        }
+        .ca-visual-content { padding-top: 32px; }
+        @media (max-width: 767.98px) {
+            .ca-stage { padding-left: 16px; padding-right: 16px; }
+            .ca-panel { padding-left: 24px; padding-right: 24px; }
+        }
+    }
+    @media (max-height: 700px) {
+        .ca-panel { padding: 18px 26px 16px; }
+        .ca-brand, .ca-mode-signup .ca-brand { min-height: 38px; margin-bottom: 12px; }
+        .ca-logo, .ca-mode-signup .ca-logo { max-height: 38px; }
+        .ca-heading, .ca-mode-signup .ca-heading { margin-bottom: 16px; }
+        .ca-heading h1, .ca-mode-signup .ca-heading h1 { font-size: 24px; margin-bottom: 7px; }
+        .ca-form-area, .ca-mode-signup .ca-form-area { margin-bottom: 14px; }
+        .ca-panel, .ca-mode-signup .ca-panel {
+            .field-name, .field-login, .field-password, .field-confirm_password { margin-bottom: 10px !important; }
+            .form-label, .col-form-label { font-size: 11px; margin-bottom: 5px; }
+            .form-control { min-height: 40px; padding: 7px 12px; }
+            .oe_login_buttons { padding-top: 10px !important; }
+            .oe_login_buttons > .btn-link { margin-top: 10px !important; }
+            .btn-primary { min-height: 40px; }
+            .o_login_auth > em { margin: 12px 0 10px !important; }
+            .o_login_auth .list-group-item { min-height: 40px; padding: 7px 14px !important; }
+        }
+        .ca-footer { font-size: 9.5px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+}

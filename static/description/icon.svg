@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="linear-pattern-0" gradientUnits="userSpaceOnUse" x1="12" y1="8" x2="116" y2="120">
+<stop offset="0" stop-color="rgb(13%, 32%, 28%)" stop-opacity="1"/>
+<stop offset="1" stop-color="rgb(5.5%, 17%, 15%)" stop-opacity="1"/>
+</linearGradient>
+</defs>
+<path fill-rule="nonzero" fill="url(#linear-pattern-0)" d="M 97 4 C 111.910156 4 124 16.089844 124 31 L 124 97 C 124 111.910156 111.910156 124 97 124 L 31 124 C 16.089844 124 4 111.910156 4 97 L 4 31 C 4 16.089844 16.089844 4 31 4 Z M 97 4 "/>
+<path fill-rule="nonzero" fill="rgb(86.27451%, 90.588235%, 85.098039%)" fill-opacity="0.12" stroke-width="2.5" stroke-linecap="butt" stroke-linejoin="round" stroke="rgb(86.27451%, 90.588235%, 85.098039%)" stroke-opacity="1" stroke-miterlimit="10" d="M 64 23 C 74 30 84 34 96 37 L 94 68 C 92 86 82 99 64 108 C 46 99 36 86 34 68 L 32 37 C 44 34 54 30 64 23 Z M 64 23 "/>
+<path fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(100%, 100%, 100%)" stroke-opacity="1" stroke-miterlimit="10" d="M 52 61 L 52 52 C 52 36 76 36 76 52 L 76 61 "/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 78 58 C 81.867188 58 85 61.132812 85 65 L 85 83 C 85 86.867188 81.867188 90 78 90 L 50 90 C 46.132812 90 43 86.867188 43 83 L 43 65 C 43 61.132812 46.132812 58 50 58 Z M 78 58 "/>
+<path fill-rule="nonzero" fill="rgb(8.235294%, 23.921569%, 21.568627%)" fill-opacity="1" d="M 67.699219 70.5 C 67.699219 75.433594 60.300781 75.433594 60.300781 70.5 C 60.300781 65.566406 67.699219 65.566406 67.699219 70.5 "/>
+<path fill-rule="nonzero" fill="rgb(8.235294%, 23.921569%, 21.568627%)" fill-opacity="1" d="M 64 72 C 64.828125 72 65.5 72.671875 65.5 73.5 L 65.5 78.5 C 65.5 79.328125 64.828125 80 64 80 C 63.171875 80 62.5 79.328125 62.5 78.5 L 62.5 73.5 C 62.5 72.671875 63.171875 72 64 72 Z M 64 72 "/>
+</svg>

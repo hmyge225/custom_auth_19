@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.custom.auth</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base_setup.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//app[@name='general_settings']" position="inside">
+                <block title="Login customization" name="custom_auth_settings" groups="base.group_system">
+                    <setting string="Company" help="These settings apply only to the current company. Switch company to configure another brand." company_dependent="1">
+                        <field name="company_id" readonly="1" options="{'no_open': True}"/>
+                    </setting>
+                    <setting string="Customize authentication" help="Disable to display the native Odoo login, signup and password reset pages for this company." company_dependent="1">
+                        <field name="custom_auth_enabled"/>
+                    </setting>
+                    <setting string="Logo" help="Optional login-specific logo. The company logo is used when empty." company_dependent="1" invisible="not custom_auth_enabled">
+                        <field name="custom_auth_logo" widget="image" class="oe_avatar" options="{'accepted_file_extensions': 'image/png,image/jpeg,image/webp,image/gif'}"/>
+                    </setting>
+                    <setting string="Background image" help="PNG, JPEG, WebP or GIF. A bundled security photograph is used when empty." company_dependent="1" invisible="not custom_auth_enabled">
+                        <field name="custom_auth_background" widget="image" style="max-width: 280px;" options="{'size': [280, 180], 'accepted_file_extensions': 'image/png,image/jpeg,image/webp,image/gif'}"/>
+                    </setting>
+                    <setting string="Brand colors" help="Use #RRGGBB. Text contrast is calculated automatically." company_dependent="1" invisible="not custom_auth_enabled">
+                        <div class="content-group">
+                            <div class="row mt8"><label for="custom_auth_primary_color" class="col-lg-4"/><field name="custom_auth_primary_color" widget="color" class="col-lg-8"/></div>
+                            <div class="row mt8"><label for="custom_auth_secondary_color" class="col-lg-4"/><field name="custom_auth_secondary_color" widget="color" class="col-lg-8"/></div>
+                        </div>
+                    </setting>
+                    <setting string="Welcome" help="Leave empty to use the translated defaults. Signup, reset and verification pages keep context-specific headings." company_dependent="1" invisible="not custom_auth_enabled">
+                        <div class="content-group">
+                            <label for="custom_auth_title"/><field name="custom_auth_title" placeholder="Welcome back."/>
+                            <label for="custom_auth_welcome_message"/><field name="custom_auth_welcome_message" placeholder="Sign in to access your workspace."/>
+                        </div>
+                    </setting>
+                    <setting string="Company slogan" help="Displayed over the background image. Line breaks are supported." company_dependent="1" invisible="not custom_auth_enabled">
+                        <field name="custom_auth_slogan" placeholder="Your business.&#10;In good hands."/>
+                    </setting>
+                    <setting string="Footer text" help="Plain text only. The default is the current year and the company name." company_dependent="1" invisible="not custom_auth_enabled">
+                        <field name="custom_auth_footer"/>
+                    </setting>
+                    <setting string="Technical support" help="Only these explicitly configured contact details are published on the login page." company_dependent="1" invisible="not custom_auth_enabled">
+                        <div class="content-group">
+                            <label for="custom_auth_support_label"/><field name="custom_auth_support_label" placeholder="Need help?"/>
+                            <label for="custom_auth_support_email"/><field name="custom_auth_support_email" widget="email"/>
+                            <label for="custom_auth_support_phone"/><field name="custom_auth_support_phone" widget="phone"/>
+                        </div>
+                    </setting>
+                    <setting string="Company identification" help="Exact domains take priority over the public login identifier. This selects branding, never user permissions or a database." company_dependent="1">
+                        <div class="content-group">
+                            <label for="custom_auth_slug"/><field name="custom_auth_slug" placeholder="my-company"/>
+                            <label for="custom_auth_domain_ids"/>
+                            <field name="custom_auth_domain_ids" context="{'default_company_id': company_id}">
+                                <list editable="bottom">
+                                    <field name="hostname" placeholder="login.example.com"/>
+                                    <field name="company_id" column_invisible="True"/>
+                                </list>
+                            </field>
+                            <label for="custom_auth_login_url"/><field name="custom_auth_login_url" widget="url" readonly="1"/>
+                        </div>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Keep the original layout intact as the disabled branch. The caller's
+         content (0) is the native form, including other authentication addons. -->
+    <template id="login_layout" inherit_id="web.login_layout" name="Custom Auth layout" priority="50">
+        <xpath expr="//t[@t-call='web.frontend_layout']/t[@t-set='html_data']" position="before">
+            <t t-set="custom_auth" t-value="request.env['res.company']._custom_auth_branding()"/>
+        </xpath>
+        <xpath expr="//t[@t-set='body_classname']" position="attributes">
+            <attribute name="t-value">'bg-100 o_custom_auth' if custom_auth['enabled'] else 'bg-100'</attribute>
+        </xpath>
+        <xpath expr="//div[hasclass('container', 'py-5')]" position="attributes">
+            <attribute name="t-if">not custom_auth['enabled']</attribute>
+        </xpath>
+        <xpath expr="//div[hasclass('container', 'py-5')]" position="before">
+            <div t-if="custom_auth['enabled']" t-attf-class="ca-stage ca-mode-#{custom_auth['page']}"
+                 t-attf-style="--ca-primary:#{custom_auth['primary']};--ca-primary-ink:#{custom_auth['primary_ink']};--ca-secondary:#{custom_auth['secondary']};--ca-secondary-ink:#{custom_auth['secondary_ink']};--ca-link:#{custom_auth['link_color']};">
+                <div class="ca-shell">
+                    <section class="ca-panel o_database_list" aria-labelledby="ca-title">
+                        <div class="ca-brand">
+                            <img class="ca-logo" t-att-src="custom_auth['logo_url']"
+                                 t-att-alt="custom_auth['company_name']"/>
+                        </div>
+                        <div class="ca-form-area">
+                            <header class="ca-heading">
+                                <span class="ca-eyebrow">Your professional workspace</span>
+                                <h1 id="ca-title" t-out="custom_auth['title']"/>
+                                <p t-out="custom_auth['welcome_message']"/>
+                            </header>
+                            <t t-out="0"/>
+                        </div>
+                        <footer class="ca-footer">
+                            <div class="ca-support" t-if="custom_auth['support_email'] or custom_auth['support_phone']">
+                                <span t-out="custom_auth['support_label']"/>
+                                <a t-if="custom_auth['support_email']"
+                                   t-att-href="'mailto:' + custom_auth['support_email']">
+                                    <i class="fa fa-envelope-o" aria-hidden="true"/>
+                                    <span t-out="custom_auth['support_email']"/>
+                                </a>
+                                <a t-if="custom_auth['support_phone']"
+                                   t-att-href="'tel:' + custom_auth['support_phone_uri']">
+                                    <i class="fa fa-phone" aria-hidden="true"/>
+                                    <span t-out="custom_auth['support_phone']"/>
+                                </a>
+                            </div>
+                            <p class="ca-copyright" t-out="custom_auth['footer']"/>
+                            <div class="ca-native-footer" t-if="not disable_footer">
+                                <a t-if="not disable_database_manager" href="/web/database/manager">Manage Databases</a>
+                                <a href="https://www.odoo.com?utm_source=db&amp;utm_medium=auth" target="_blank" rel="noopener noreferrer">Powered by <span>Odoo</span></a>
+                            </div>
+                        </footer>
+                    </section>
+                    <aside class="ca-visual" aria-label="Company welcome">
+                        <img class="ca-visual-image" t-att-src="custom_auth['background_url']" alt="" fetchpriority="high"/>
+                        <div class="ca-visual-shade"/>
+                        <div class="ca-visual-content">
+                            <span class="ca-visual-label">
+                                <span class="ca-status-dot" aria-hidden="true"/>
+                                <t t-out="custom_auth['company_name']"/>
+                            </span>
+                            <p class="ca-slogan" t-out="custom_auth['slogan']"/>
+                            <div class="ca-visual-rule" aria-hidden="true"/>
+                        </div>
+                        <div class="ca-visual-caption">
+                            <span class="ca-caption-icon" aria-hidden="true"><i class="fa fa-shield"/></span>
+                            <span>Your everyday work, connected.</span>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </xpath>
+    </template>
+
+    <!-- A hidden appearance hint survives the native login POST. No action,
+         credential field, CSRF token, captcha or redirect handler is replaced. -->
+    <template id="login_company_hint" inherit_id="web.login" name="Keep login appearance selection" priority="50">
+        <xpath expr="//form/input[@name='csrf_token']" position="after">
+            <input t-if="request.params.get('auth_company')" type="hidden" name="auth_company"
+                   t-att-value="request.params.get('auth_company')"/>
+        </xpath>
+        <xpath expr="//button[hasclass('o_show_password')]" position="attributes">
+            <attribute name="aria-label">Show or hide password</attribute>
+        </xpath>
+    </template>
+
+    <template id="signup_password_labels" inherit_id="auth_signup.fields" name="Accessible password controls">
+        <xpath expr="//input[@id='password']/following-sibling::button[1]" position="attributes">
+            <attribute name="aria-label">Show or hide password</attribute>
+        </xpath>
+        <xpath expr="//input[@id='confirm_password']/following-sibling::button[1]" position="attributes">
+            <attribute name="aria-label">Show or hide password confirmation</attribute>
+        </xpath>
+    </template>
+</odoo>
